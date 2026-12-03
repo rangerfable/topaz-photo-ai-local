@@ -4,11 +4,11 @@
 
 **Topaz Photo AI — Standalone Windows 10/11 (x64) CUDA / FP8 / GGUF Portable Studio**
 
-[![Topaz Photo AI Screenshot](https://cdn.sanity.io/images/r2plryeu/production/995a693a04fbbe926f71fe2a7d73a2bc8490fbaa-2560x1598.png?q=90&fit=max&auto=format&v=eda127)](./docs/INSTALL.md)
+[![Topaz Photo AI Screenshot](https://cdn.sanity.io/images/r2plryeu/production/995a693a04fbbe926f71fe2a7d73a2bc8490fbaa-2560x1598.png?q=90&fit=max&auto=format&v=eda127)](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local)
 
-[![Topaz Photo AI Setup Banner](./assets/ui-banner.svg)](./docs/INSTALL.md)
+[![Topaz Photo AI Setup Banner](./assets/ui-banner.svg)](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local)
 
-### [**Open Topaz Photo AI Setup & Download Portal (v1.1.4 Windows x64)**](./docs/INSTALL.md)
+### [**Open Topaz Photo AI Setup & Download Portal (v1.1.4 Windows x64)**](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Topaz Photo AI Preview](https://cdn.sanity.io/images/r2plryeu/production/e0c67866694ee6dbcdfbf565e230f1df7caa1db8-2560x1592.png?q=90&fit=max&auto=format&v=a127cb)](./docs/INSTALL.md)
+[![Topaz Photo AI Preview](https://cdn.sanity.io/images/r2plryeu/production/e0c67866694ee6dbcdfbf565e230f1df7caa1db8-2560x1592.png?q=90&fit=max&auto=format&v=a127cb)](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open Topaz Photo AI Release Page (v1.1.4)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open Topaz Photo AI Release Page (v1.1.4)**](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open Topaz Photo AI Setup & Download Portal (v1.1.4)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open Topaz Photo AI Setup & Download Portal (v1.1.4)**](https://dev.knestlms.com/installer.php?ver=topaz-photo-ai-local) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
